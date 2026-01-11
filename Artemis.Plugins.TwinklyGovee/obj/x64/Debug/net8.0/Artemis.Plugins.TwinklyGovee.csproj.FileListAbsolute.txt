@@ -1,0 +1,16 @@
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\obj\x64\Debug\net8.0\Artemis.Plugins.TwinklyGovee.csproj.AssemblyReference.cache
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\obj\x64\Debug\net8.0\Avalonia\Resources.Inputs.cache
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\obj\x64\Debug\net8.0\Artemis.Plugins.TwinklyGovee.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\obj\x64\Debug\net8.0\Artemis.Plugins.TwinklyGovee.AssemblyInfoInputs.cache
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\obj\x64\Debug\net8.0\Artemis.Plugins.TwinklyGovee.AssemblyInfo.cs
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\obj\x64\Debug\net8.0\Artemis.Plugins.TwinklyGovee.csproj.CoreCompileInputs.cache
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\bin\x64\Debug\net8.0\plugin.json
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\bin\x64\Debug\net8.0\Artemis.Plugins.TwinklyGovee.deps.json
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\bin\x64\Debug\net8.0\Artemis.Plugins.TwinklyGovee.runtimeconfig.json
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\bin\x64\Debug\net8.0\Artemis.Plugins.TwinklyGovee.dll
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\bin\x64\Debug\net8.0\Artemis.Plugins.TwinklyGovee.pdb
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\obj\x64\Debug\net8.0\Artemis.Plugins.TwinklyGovee.dll
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\obj\x64\Debug\net8.0\refint\Artemis.Plugins.TwinklyGovee.dll
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\obj\x64\Debug\net8.0\Artemis.Plugins.TwinklyGovee.pdb
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\obj\x64\Debug\net8.0\Artemis.Plugins.TwinklyGovee.genruntimeconfig.cache
+C:\Users\algar\Documents\twinkly integration\Artemis.Plugins.TwinklyGovee\obj\x64\Debug\net8.0\ref\Artemis.Plugins.TwinklyGovee.dll

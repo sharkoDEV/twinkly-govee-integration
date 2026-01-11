@@ -1,0 +1,15 @@
+{
+    "Guid": "2A7F14F5-9D63-45D2-9983-49D6E0F18F05",
+    "Name": "govee / twinkly integration",
+    "Description": "plugin to integrate govee and twinkly device",
+    "Author": "sh4rk0",
+    "Website": "sh4rk0sint.org",
+    "Repository": "",
+    "Icon": "QuestionMark",
+    "Version": "1.0.0.0",
+    "Main": "Artemis.Plugins.TwinklyGovee.dll",
+    "AutoEnableProperties": true,
+    "RequiresAdmin": false,
+    "Platforms": "Windows,Linux,OSX",
+    "Api": "1.0.0"
+}
